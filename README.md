@@ -1,7 +1,7 @@
 # Sélection de site optimal sous QGIS (FOSS-GIS)
 ### *Optimal Site Selection Analysis — From QGIS 2.18 (2017) to QGIS 3.44 LTR Automation*
 
-Ce dépôt présente l'automatisation complète d'une chaîne d'analyse spatiale multicritère pour l'identification de sites optimaux d'aménagement urbain, développée sous **QGIS 3.44 LTR** sans aucune dépendance externe (ni SAGA, ni GRASS).
+Ce dépôt présente l'automatisation complète d'une chaîne d'analyse spatiale multicritère pour l'identification de sites optimaux d'aménagement urbain, développée sous **QGIS 3.44 LTR** sans aucune dépendance externe.
 
 Ce travail s'appuie sur la méthodologie publiée en 2017 (*Chaaban & Darwishe, University of Lattakia (formerly Tishreen), Journal*) et illustre la modernisation du workflow vers des outils natifs, portables et reproductibles.
 
